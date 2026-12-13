@@ -1,0 +1,18 @@
+{
+  "rows": 3349,
+  "prices": 1222,
+  "ties": 43,
+  "sha256": "27f265a203528d63ffc6fd0bf1277c4f42f31f02d22d41808b88459afbbb0500",
+  "order": [
+    "q9",
+    "q14",
+    "q7",
+    "qa"
+  ],
+  "input_sha256": {
+    "q9": "d55d81fd96158a6ed297602ce6b81c3dd61ad5b50044cb5ef51773e67cbba507",
+    "q14": "6519bfa2dfc1c9f75a41f6faf5fdc9e6deefa0b339c389206500aaf4e4eae2c0",
+    "q7": "55828284076929133e5d206b72a9c634ba42dd9be777eeee1307503bc9de8102",
+    "qa": "fdee242565d69e9bbc9517f2f49bf25dbe73a92a5c647903fbe8f5c6148a8ca6"
+  }
+}

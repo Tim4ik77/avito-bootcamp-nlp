@@ -1,0 +1,9 @@
+# Python 3.12, CUDA
+torch==2.11.0
+transformers==5.12.1
+peft==0.19.1
+accelerate==1.13.0
+safetensors==0.8.0
+huggingface-hub==1.9.1
+tokenizers==0.22.2
+scikit-learn==1.8.0
